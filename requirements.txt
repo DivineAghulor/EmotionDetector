@@ -1,0 +1,12 @@
+pip>=25.3
+setuptools>=68.0.0
+wheel
+build
+
+flask
+gunicorn
+numpy
+opencv-python
+scikit-learn
+pillow
+joblib
